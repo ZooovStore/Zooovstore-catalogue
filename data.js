@@ -5688,6 +5688,13 @@ const CATEGORIES = [
 "p": "Rs. 699/- per set",
 "d": "Officially licensed Disney Zootopia 2 ceramic bowls, 4 character designs in gift box | MOQ: 4 sets",
 "x": 4
+},
+{
+"c": "CM-02",
+"n": "Toy Story Bowl Set (Set of 4)",
+"p": "Rs. 675/- per set",
+"d": "Officially licensed Disney Pixar Toy Story ceramic bowls, 4 character designs in suitcase gift box | MOQ: 4 sets",
+"x": 1
 }
 ]
 }
