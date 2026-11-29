@@ -5675,7 +5675,23 @@ const CATEGORIES = [
 "name": "Crockery & Mugs",
 "icon": "☕",
 "slug": "crockery-mugs",
-"subs": []
+"subs": [
+{
+"g": "Crockery & Mugs",
+"t": "Crockery & Mugs",
+"code": "CM",
+"slug": "cm",
+"items": [
+{
+"c": "CM-01",
+"n": "Zootopia Bowl Set (Set of 4)",
+"p": "Rs. 699/- per set",
+"d": "Officially licensed Disney Zootopia 2 ceramic bowls, 4 character designs in gift box | MOQ: 4 sets",
+"x": 4
+}
+]
+}
+]
 },
 {
 "name": "Household",
