@@ -5711,6 +5711,78 @@ const CATEGORIES = [
 "n": "Mini Tote Bag Charm",
 "p": "Rs. 450/- each",
 "d": "Mini leather-look tote with chain & hook, bag charm / keychain | MOQ: 4 pcs"
+},
+{
+"c": "BG-02",
+"n": "Knit Bucket Bag – Butterfly",
+"p": "Rs. 275/- each",
+"d": "Knitted bucket handbag with rope handles, snap button | MOQ: 6 pcs"
+},
+{
+"c": "BG-03",
+"n": "Knit Bucket Bag – Pink Daisy",
+"p": "Rs. 275/- each",
+"d": "Knitted bucket handbag with rope handles, snap button | MOQ: 6 pcs"
+},
+{
+"c": "BG-04",
+"n": "Knit Bucket Bag – Pink Tulip",
+"p": "Rs. 275/- each",
+"d": "Knitted bucket handbag with rope handles, snap button | MOQ: 6 pcs"
+},
+{
+"c": "BG-05",
+"n": "Knit Bucket Bag – Yellow Flower",
+"p": "Rs. 275/- each",
+"d": "Knitted bucket handbag with rope handles, snap button | MOQ: 6 pcs"
+},
+{
+"c": "BG-06",
+"n": "Knit Bucket Bag – Red Sakura",
+"p": "Rs. 275/- each",
+"d": "Knitted bucket handbag with rope handles, snap button | MOQ: 6 pcs"
+},
+{
+"c": "BG-07",
+"n": "Knit Bucket Bag – Panda Love",
+"p": "Rs. 275/- each",
+"d": "Knitted bucket handbag with rope handles, snap button | MOQ: 6 pcs"
+},
+{
+"c": "BG-08",
+"n": "Knit Bucket Bag – Pink Rose",
+"p": "Rs. 275/- each",
+"d": "Knitted bucket handbag with rope handles, snap button | MOQ: 6 pcs"
+},
+{
+"c": "BG-09",
+"n": "Knit Bucket Bag – Black Polka Dot",
+"p": "Rs. 275/- each",
+"d": "Knitted bucket handbag with rope handles, snap button | MOQ: 6 pcs"
+},
+{
+"c": "BG-10",
+"n": "Knit Bucket Bag – Brown Diamond",
+"p": "Rs. 275/- each",
+"d": "Knitted bucket handbag with rope handles, snap button | MOQ: 6 pcs"
+},
+{
+"c": "BG-11",
+"n": "Knit Bucket Bag – Black Star",
+"p": "Rs. 275/- each",
+"d": "Knitted bucket handbag with rope handles, snap button | MOQ: 6 pcs"
+},
+{
+"c": "BG-12",
+"n": "Knit Bucket Bag – Cool Puppy",
+"p": "Rs. 275/- each",
+"d": "Knitted bucket handbag with rope handles, snap button | MOQ: 6 pcs"
+},
+{
+"c": "BG-13",
+"n": "Knit Bucket Bag – Love Face",
+"p": "Rs. 275/- each",
+"d": "Knitted bucket handbag with rope handles, snap button | MOQ: 6 pcs"
 }
 ]
 }
