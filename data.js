@@ -5702,6 +5702,13 @@ const CATEGORIES = [
 "p": "Rs. 699/- per set",
 "d": "Officially licensed Peanuts Snoopy underglaze ceramic bowls, 4 designs in gift box | MOQ: 4 sets",
 "x": 2
+},
+{
+"c": "CM-04",
+"n": "Stitch Bowl Set (Set of 4)",
+"p": "Rs. 699/- per set",
+"d": "Officially licensed Disney Stitch ceramic bowls, 4 designs in gift box | MOQ: 4 sets",
+"x": 1
 }
 ]
 }
