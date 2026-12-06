@@ -4440,6 +4440,12 @@ const CATEGORIES = [
 "n": "Three Jar Set",
 "p": "Rs. 250/- per set",
 "d": "Printed handle gift box with window, 3 printed vacuum-sealed tin jars & ribbon, assorted designs | MOQ: 50 sets"
+},
+{
+"c": "TJ-06",
+"n": "3 x 6 inch Tin Jar",
+"p": "Rs. 55/- each",
+"d": "Printed vacuum-sealed round tin jar, 200-250 g capacity, assorted designs | MOQ: 100 pcs"
 }
 ]
 },
