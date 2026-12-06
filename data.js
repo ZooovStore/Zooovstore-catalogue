@@ -4458,6 +4458,12 @@ const CATEGORIES = [
 "n": "3 x 3 inch Tin Jar",
 "p": "Rs. 53/- each",
 "d": "Printed vacuum-sealed round tin jar, 100-150 g capacity, assorted designs | MOQ: 100 pcs"
+},
+{
+"c": "TJ-09",
+"n": "6 Inch Tin with Gift Box",
+"p": "Rs. 110/- each",
+"d": "One 3 x 6 inch printed tin jar in a matching window gift box with handle (73 x 150 mm), assorted designs | MOQ: 100 pcs"
 }
 ]
 },
