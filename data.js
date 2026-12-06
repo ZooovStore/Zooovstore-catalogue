@@ -4464,6 +4464,12 @@ const CATEGORIES = [
 "n": "6 Inch Tin with Gift Box",
 "p": "Rs. 110/- each",
 "d": "One 3 x 6 inch printed tin jar in a matching window gift box with handle (73 x 150 mm), assorted designs | MOQ: 100 pcs"
+},
+{
+"c": "TJ-10",
+"n": "Two Jar Hamper Set",
+"p": "Rs. 170/- per set",
+"d": "Foldable printed window bag with golden ribbon + 2 matching vacuum-sealed tin jars, assorted designs | MOQ: 50 sets"
 }
 ]
 },
