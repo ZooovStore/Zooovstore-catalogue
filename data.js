@@ -4434,6 +4434,12 @@ const CATEGORIES = [
 "n": "Rectangular Tin Jar",
 "p": "Rs. 60/- each",
 "d": "Printed tin box, 4.75 x 4 x 1.75 inch, assorted colours | MOQ: 100 pcs"
+},
+{
+"c": "TJ-05",
+"n": "Three Jar Set",
+"p": "Rs. 250/- per set",
+"d": "Printed handle gift box with window, 3 printed vacuum-sealed tin jars & ribbon, assorted designs | MOQ: 50 sets"
 }
 ]
 },
