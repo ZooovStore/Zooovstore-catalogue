@@ -4446,6 +4446,12 @@ const CATEGORIES = [
 "n": "3 x 6 inch Tin Jar",
 "p": "Rs. 55/- each",
 "d": "Printed vacuum-sealed round tin jar, 200-250 g capacity, assorted designs | MOQ: 100 pcs"
+},
+{
+"c": "TJ-07",
+"n": "3 x 4 inch Printed Tin Jar",
+"p": "Rs. 55/- each",
+"d": "Printed round tin jar, 3 x 4 inch, assorted designs | MOQ: 100 pcs"
 }
 ]
 },
