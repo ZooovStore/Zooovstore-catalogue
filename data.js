@@ -4416,6 +4416,12 @@ const CATEGORIES = [
 "n": "3 Jar Foldable Set",
 "p": "Rs. 199/- per set",
 "d": "1 foldable window gift box + 3 printed tin jars, mix & match designs | MOQ: 50 sets"
+},
+{
+"c": "TJ-02",
+"n": "Two Jar Set",
+"p": "Rs. 179/- per set",
+"d": "1 foldable outer bag + 2 vacuum-sealed tin jars + ribbon | MOQ: 50 sets"
 }
 ]
 },
