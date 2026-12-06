@@ -4476,6 +4476,12 @@ const CATEGORIES = [
 "n": "Two Jar Set (3x3 inch Jars)",
 "p": "Rs. 150/- per set",
 "d": "Printed outer box with window and ribbon + 2 matching 3 x 3 inch tin jars, assorted designs | MOQ: 50 sets"
+},
+{
+"c": "TJ-12",
+"n": "Budget Friendly Hamper Set",
+"p": "Rs. 175/- per set",
+"d": "Matching foldable printed carry bag with ribbon + 2 vacuum-sealed tin jars, assorted designs | MOQ: 50 sets"
 }
 ]
 },
