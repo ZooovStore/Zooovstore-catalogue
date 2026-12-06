@@ -3901,6 +3901,12 @@ const CATEGORIES = [
 "c": "BR-16",
 "p": "Rs. 70/- each",
 "d": "Free size Bracelet + Ring Combo | MOQ: 50 pcs"
+},
+{
+"c": "BR-17",
+"n": "Bracelete, Ring, Tikka Combo",
+"p": "Rs. 70/- per set",
+"d": "Pearl bracelet + ring + maang tikka with multicolour floral petals | MOQ: 30 sets"
 }
 ]
 },
