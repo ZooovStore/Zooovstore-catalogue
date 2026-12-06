@@ -4482,6 +4482,12 @@ const CATEGORIES = [
 "n": "Budget Friendly Hamper Set",
 "p": "Rs. 175/- per set",
 "d": "Matching foldable printed carry bag with ribbon + 2 vacuum-sealed tin jars, assorted designs | MOQ: 50 sets"
+},
+{
+"c": "TJ-13",
+"n": "Dome Printed Jars",
+"p": "Rs. 55/- each",
+"d": "Printed round tin jar with dome cap lid, assorted designs | MOQ: 100 pcs"
 }
 ]
 },
