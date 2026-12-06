@@ -4428,6 +4428,12 @@ const CATEGORIES = [
 "n": "One Jar Combo",
 "p": "Rs. 85/- per set",
 "d": "1 printed tin jar (3 x 3 inch) + 1 window gift box, mix & match designs | MOQ: 100 sets"
+},
+{
+"c": "TJ-04",
+"n": "Rectangular Tin Jar",
+"p": "Rs. 60/- each",
+"d": "Printed tin box, 4.75 x 4 x 1.75 inch, assorted colours | MOQ: 100 pcs"
 }
 ]
 },
