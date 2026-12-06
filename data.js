@@ -4470,6 +4470,12 @@ const CATEGORIES = [
 "n": "Two Jar Hamper Set",
 "p": "Rs. 170/- per set",
 "d": "Foldable printed window bag with golden ribbon + 2 matching vacuum-sealed tin jars, assorted designs | MOQ: 50 sets"
+},
+{
+"c": "TJ-11",
+"n": "Two Jar Set (3x3 inch Jars)",
+"p": "Rs. 150/- per set",
+"d": "Printed outer box with window and ribbon + 2 matching 3 x 3 inch tin jars, assorted designs | MOQ: 50 sets"
 }
 ]
 },
