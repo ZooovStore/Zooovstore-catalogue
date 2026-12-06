@@ -4422,6 +4422,12 @@ const CATEGORIES = [
 "n": "Two Jar Set",
 "p": "Rs. 179/- per set",
 "d": "1 foldable outer bag + 2 vacuum-sealed tin jars + ribbon | MOQ: 50 sets"
+},
+{
+"c": "TJ-03",
+"n": "One Jar Combo",
+"p": "Rs. 85/- per set",
+"d": "1 printed tin jar (3 x 3 inch) + 1 window gift box, mix & match designs | MOQ: 100 sets"
 }
 ]
 },
