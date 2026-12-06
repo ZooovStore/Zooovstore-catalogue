@@ -4406,6 +4406,20 @@ const CATEGORIES = [
 ]
 },
 {
+"g": "Tin Jars & Hampers",
+"t": "Tin Jars & Hampers",
+"code": "TJ",
+"slug": "tj",
+"items": [
+{
+"c": "TJ-01",
+"n": "3 Jar Foldable Set",
+"p": "Rs. 199/- per set",
+"d": "1 foldable window gift box + 3 printed tin jars, mix & match designs | MOQ: 50 sets"
+}
+]
+},
+{
 "g": "German Silver",
 "t": "German Silver Glass Set",
 "code": "GG",
