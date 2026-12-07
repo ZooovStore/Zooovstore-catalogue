@@ -5005,6 +5005,12 @@ const CATEGORIES = [
 "n": "Christmas Sling Bag",
 "p": "Rs. 99/- each",
 "d": "Car-shaped zip sling bag with Santa & Merry Christmas prints, assorted designs | MOQ: 30 pcs"
+},
+{
+"c": "XM-39",
+"n": "Christmas Duffle Bag",
+"p": "Rs. 150/- each",
+"d": "Round zip duffle bag with shoulder strap, Santa & Merry Christmas prints, assorted designs | MOQ: 30 pcs"
 }
 ]
 }
@@ -5972,6 +5978,12 @@ const CATEGORIES = [
 "n": "Christmas Sling Bag",
 "p": "Rs. 99/- each",
 "d": "Car-shaped zip sling bag with Santa & Merry Christmas prints, assorted designs | MOQ: 30 pcs"
+},
+{
+"c": "BG-15",
+"n": "Christmas Duffle Bag",
+"p": "Rs. 150/- each",
+"d": "Round zip duffle bag with shoulder strap, Santa & Merry Christmas prints, assorted designs | MOQ: 30 pcs"
 }
 ]
 }
