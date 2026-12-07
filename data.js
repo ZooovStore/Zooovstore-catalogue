@@ -4999,6 +4999,12 @@ const CATEGORIES = [
 "n": "Christmas Mini Round Tin",
 "p": "Rs. 45/- each",
 "d": "Mini round red Christmas tin with printed lid, assorted designs | MOQ: 12 pcs"
+},
+{
+"c": "XM-38",
+"n": "Christmas Sling Bag",
+"p": "Rs. 99/- each",
+"d": "Car-shaped zip sling bag with Santa & Merry Christmas prints, assorted designs | MOQ: 30 pcs"
 }
 ]
 }
@@ -5960,6 +5966,12 @@ const CATEGORIES = [
 "n": "Knit Bucket Bag – Love Face",
 "p": "Rs. 275/- each",
 "d": "Knitted bucket handbag with rope handles, snap button | MOQ: 6 pcs"
+},
+{
+"c": "BG-14",
+"n": "Christmas Sling Bag",
+"p": "Rs. 99/- each",
+"d": "Car-shaped zip sling bag with Santa & Merry Christmas prints, assorted designs | MOQ: 30 pcs"
 }
 ]
 }
