@@ -4488,6 +4488,30 @@ const CATEGORIES = [
 "n": "Dome Printed Jars",
 "p": "Rs. 55/- each",
 "d": "Printed round tin jar with dome cap lid, assorted designs | MOQ: 100 pcs"
+},
+{
+"c": "TJ-14",
+"n": "Christmas Round Tin Box",
+"p": "Rs. 45/- each",
+"d": "Red round tin box with Santa, snowman & Merry Christmas prints, assorted designs | MOQ: 12 pcs"
+},
+{
+"c": "TJ-15",
+"n": "Christmas Tin Box",
+"p": "Rs. 45/- each",
+"d": "Red Christmas tin box with printed lid (Santa, tree, snowman), assorted designs | MOQ: 12 pcs"
+},
+{
+"c": "TJ-16",
+"n": "Christmas Heart Tin Box",
+"p": "Rs. 45/- each",
+"d": "Heart-shaped red Christmas tin box, assorted Santa & tree designs | MOQ: 12 pcs"
+},
+{
+"c": "TJ-17",
+"n": "Christmas Mini Round Tin",
+"p": "Rs. 45/- each",
+"d": "Mini round red Christmas tin with printed lid, assorted designs | MOQ: 12 pcs"
 }
 ]
 },
@@ -4951,6 +4975,30 @@ const CATEGORIES = [
 "n": "Christmas LED Pen",
 "p": "Rs. 45/- each",
 "d": "Light-up gel pen with Christmas topper (Santa, tree), red, green & white | MOQ: 48 pcs"
+},
+{
+"c": "XM-34",
+"n": "Christmas Round Tin Box",
+"p": "Rs. 45/- each",
+"d": "Red round tin box with Santa, snowman & Merry Christmas prints, assorted designs | MOQ: 12 pcs"
+},
+{
+"c": "XM-35",
+"n": "Christmas Tin Box",
+"p": "Rs. 45/- each",
+"d": "Red Christmas tin box with printed lid (Santa, tree, snowman), assorted designs | MOQ: 12 pcs"
+},
+{
+"c": "XM-36",
+"n": "Christmas Heart Tin Box",
+"p": "Rs. 45/- each",
+"d": "Heart-shaped red Christmas tin box, assorted Santa & tree designs | MOQ: 12 pcs"
+},
+{
+"c": "XM-37",
+"n": "Christmas Mini Round Tin",
+"p": "Rs. 45/- each",
+"d": "Mini round red Christmas tin with printed lid, assorted designs | MOQ: 12 pcs"
 }
 ]
 }
