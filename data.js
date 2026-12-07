@@ -5011,6 +5011,12 @@ const CATEGORIES = [
 "n": "Christmas Duffle Bag",
 "p": "Rs. 150/- each",
 "d": "Round zip duffle bag with shoulder strap, Santa & Merry Christmas prints, assorted designs | MOQ: 30 pcs"
+},
+{
+"c": "XM-40",
+"n": "Christmas Steel Bottle (500ml)",
+"p": "Rs. 499/- each",
+"d": "500 ml stainless steel bottle with Christmas prints (Santa, tree, snowman, stars), assorted designs | MOQ: 12 pcs"
 }
 ]
 }
@@ -5083,6 +5089,12 @@ const CATEGORIES = [
 "n": "Christmas Steel Sipper",
 "p": "Rs. 599/- each",
 "d": "Stainless steel coffee sipper with strap, Christmas prints | MOQ: 4 pcs"
+},
+{
+"c": "SBT-04",
+"n": "Christmas Steel Bottle (500ml)",
+"p": "Rs. 499/- each",
+"d": "500 ml stainless steel bottle with Christmas prints (Santa, tree, snowman, stars), assorted designs | MOQ: 12 pcs"
 }
 ]
 }
