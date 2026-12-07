@@ -2989,7 +2989,7 @@ const CATEGORIES = [
 {
 "c": "JB-01",
 "n": "Floral Jute Clutch",
-"p": "Rs. 120/- each",
+"p": "Rs. 110/- each",
 "d": "Floral Jute Clutch | MOQ: 15 pcs"
 }
 ]
