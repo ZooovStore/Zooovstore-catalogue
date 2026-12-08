@@ -5017,6 +5017,12 @@ const CATEGORIES = [
 "n": "Christmas Steel Bottle (500ml)",
 "p": "Rs. 499/- each",
 "d": "500 ml stainless steel bottle with Christmas prints (Santa, tree, snowman, stars), assorted designs | MOQ: 12 pcs"
+},
+{
+"c": "XM-41",
+"n": "Premium Christmas Cutlery Set",
+"p": "Rs. 349/- per set",
+"d": "4 pcs gold-finish cutlery (2 spoons + 2 forks) with Santa, reindeer, snowman & tree toppers, window gift box | MOQ: 12 sets"
 }
 ]
 }
