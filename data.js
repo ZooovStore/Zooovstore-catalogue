@@ -5893,6 +5893,36 @@ const CATEGORIES = [
 "n": "Cutiee Hand Towel",
 "p": "Rs. 160/- each",
 "d": "Plush hand towel with hanging loop, polar bear, puppy, husky, owl & hedgehog designs, assorted | MOQ: 25 pcs"
+},
+{
+"c": "TW-08",
+"n": "Cry Baby Hand Towel",
+"p": "Rs. 128/- each",
+"d": "Plush hand towel with hanging loop, Crybaby character designs, assorted | MOQ: 25 pcs"
+},
+{
+"c": "TW-09",
+"n": "Shinchan Hand Towel",
+"p": "Rs. 132/- each",
+"d": "Plush hand towel with hanging loop, Shinchan character designs, assorted | MOQ: 25 pcs"
+},
+{
+"c": "TW-10",
+"n": "Doraemon Hand Towel",
+"p": "Rs. 148/- each",
+"d": "Plush hand towel with hanging loop, Doraemon in 4 poses, assorted | MOQ: 25 pcs"
+},
+{
+"c": "TW-11",
+"n": "Bubu Dudu Hand Towel",
+"p": "Rs. 132/- each",
+"d": "Plush hand towel with hanging loop, Bubu (bear) & Dudu (panda) designs | MOQ: 25 pcs"
+},
+{
+"c": "TW-12",
+"n": "Hello Kitty Hand Towel",
+"p": "Rs. 132/- each",
+"d": "Plush hand towel with hanging loop, Hello Kitty in 4 outfits, assorted | MOQ: 25 pcs"
 }
 ]
 }
