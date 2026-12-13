@@ -5023,6 +5023,12 @@ const CATEGORIES = [
 "n": "Premium Christmas Cutlery Set",
 "p": "Rs. 349/- per set",
 "d": "4 pcs gold-finish cutlery (2 spoons + 2 forks) with Santa, reindeer, snowman & tree toppers, window gift box | MOQ: 12 sets"
+},
+{
+"c": "XM-42",
+"n": "Christmas Hand Towel",
+"p": "Rs. 132/- each",
+"d": "Plush hand towel with hanging loop, Santa, snowman, gingerbread, reindeer & tree designs, assorted | MOQ: 25 pcs"
 }
 ]
 }
@@ -5869,6 +5875,12 @@ const CATEGORIES = [
 "n": "Cute Friends Hand Towel",
 "p": "Rs. 135/- each",
 "d": "Plush hand towel with hanging loop, fox, panda, kitty & duckling peeking from a pouch, assorted | MOQ: 25 pcs"
+},
+{
+"c": "TW-05",
+"n": "Christmas Hand Towel",
+"p": "Rs. 132/- each",
+"d": "Plush hand towel with hanging loop, Santa, snowman, gingerbread, reindeer & tree designs, assorted | MOQ: 25 pcs"
 }
 ]
 }
