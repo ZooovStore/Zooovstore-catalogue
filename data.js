@@ -5839,7 +5839,22 @@ const CATEGORIES = [
 "name": "Towels",
 "icon": "🧺",
 "slug": "towels",
-"subs": []
+"subs": [
+{
+"g": "Towels",
+"t": "Towels",
+"code": "TW",
+"slug": "tw",
+"items": [
+{
+"c": "TW-01",
+"n": "Panda Towel",
+"p": "Rs. 132/- each",
+"d": "Soft panda-shaped hand towel with hanging loop, assorted colours & poses | MOQ: 24 pcs"
+}
+]
+}
+]
 },
 {
 "name": "Crockery & Mugs",
