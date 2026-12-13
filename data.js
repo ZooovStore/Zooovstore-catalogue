@@ -5857,6 +5857,12 @@ const CATEGORIES = [
 "n": "Kawaii Animal Hand Towel",
 "p": "Rs. 99/- each",
 "d": "Soft plush hand towel with hanging loop, cute bunny, puppy & teddy faces, assorted designs | MOQ: 25 pcs"
+},
+{
+"c": "TW-03",
+"n": "Big Cute Animal Hand Towel",
+"p": "Rs. 145/- each",
+"d": "Large plush hand towel with hanging loop, bear, penguin & piggy designs with 'cute' embroidery, assorted | MOQ: 25 pcs"
 }
 ]
 }
