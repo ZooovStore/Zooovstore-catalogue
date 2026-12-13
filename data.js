@@ -4779,16 +4779,10 @@ const CATEGORIES = [
 "slug": "xm",
 "items": [
 {
-"c": "XM-01",
-"n": "Christmas Cutlery Set (2 Pcs)",
-"p": "Rs. 165/- per set",
-"d": "Spoon + fork with Christmas toppers, gift box | MOQ: 6 sets"
-},
-{
-"c": "XM-02",
-"n": "Christmas Cutlery Set (4 Pcs)",
-"p": "Rs. 220/- per set",
-"d": "2 spoons + 2 forks with Christmas toppers, gift box | MOQ: 6 sets"
+"c": "XM-43",
+"n": "Big Spoon Cutlery Set",
+"p": "Rs. 190/- per set",
+"d": "Gold-finish spoon & fork with 3D Christmas toppers (Santa, tree, bell, reindeer stocking) in Merry Christmas window gift box | MOQ: 20 sets"
 },
 {
 "c": "XM-03",
@@ -5029,12 +5023,6 @@ const CATEGORIES = [
 "n": "Christmas Hand Towel",
 "p": "Rs. 132/- each",
 "d": "Plush hand towel with hanging loop, Santa, snowman, gingerbread, reindeer & tree designs, assorted | MOQ: 25 pcs"
-},
-{
-"c": "XM-43",
-"n": "Big Spoon Cutlery Set",
-"p": "Rs. 190/- per set",
-"d": "Gold-finish spoon & fork with 3D Christmas toppers (Santa, tree, bell, reindeer stocking) in Merry Christmas window gift box | MOQ: 20 sets"
 }
 ]
 }
