@@ -4785,12 +4785,6 @@ const CATEGORIES = [
 "d": "Gold-finish spoon & fork with 3D Christmas toppers (Santa, tree, bell, reindeer stocking) in Merry Christmas window gift box | MOQ: 20 sets"
 },
 {
-"c": "XM-03",
-"n": "Christmas Steel Tumbler",
-"p": "Rs. 650/- each",
-"d": "Stainless steel tumbler with handle, festive prints | MOQ: 4 pcs"
-},
-{
 "c": "XM-04",
 "n": "Christmas Steel Stylo Tumbler",
 "p": "Rs. 650/- each",
