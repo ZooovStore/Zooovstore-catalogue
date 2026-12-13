@@ -5851,6 +5851,12 @@ const CATEGORIES = [
 "n": "Panda Towel",
 "p": "Rs. 132/- each",
 "d": "Soft panda-shaped hand towel with hanging loop, assorted colours & poses | MOQ: 24 pcs"
+},
+{
+"c": "TW-02",
+"n": "Kawaii Animal Hand Towel",
+"p": "Rs. 99/- each",
+"d": "Soft plush hand towel with hanging loop, cute bunny, puppy & teddy faces, assorted designs | MOQ: 25 pcs"
 }
 ]
 }
