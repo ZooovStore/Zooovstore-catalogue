@@ -5881,6 +5881,12 @@ const CATEGORIES = [
 "n": "Christmas Hand Towel",
 "p": "Rs. 132/- each",
 "d": "Plush hand towel with hanging loop, Santa, snowman, gingerbread, reindeer & tree designs, assorted | MOQ: 25 pcs"
+},
+{
+"c": "TW-06",
+"n": "Ocean Range Hand Towel",
+"p": "Rs. 145/- each",
+"d": "Plush hand towel with hanging loop, fish, crab & octopus designs, assorted | MOQ: 25 pcs"
 }
 ]
 }
