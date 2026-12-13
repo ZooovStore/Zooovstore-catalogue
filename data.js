@@ -5887,6 +5887,12 @@ const CATEGORIES = [
 "n": "Ocean Range Hand Towel",
 "p": "Rs. 145/- each",
 "d": "Plush hand towel with hanging loop, fish, crab & octopus designs, assorted | MOQ: 25 pcs"
+},
+{
+"c": "TW-07",
+"n": "Cutiee Hand Towel",
+"p": "Rs. 160/- each",
+"d": "Plush hand towel with hanging loop, polar bear, puppy, husky, owl & hedgehog designs, assorted | MOQ: 25 pcs"
 }
 ]
 }
