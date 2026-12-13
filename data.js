@@ -5863,6 +5863,12 @@ const CATEGORIES = [
 "n": "Big Cute Animal Hand Towel",
 "p": "Rs. 145/- each",
 "d": "Large plush hand towel with hanging loop, bear, penguin & piggy designs with 'cute' embroidery, assorted | MOQ: 25 pcs"
+},
+{
+"c": "TW-04",
+"n": "Cute Friends Hand Towel",
+"p": "Rs. 135/- each",
+"d": "Plush hand towel with hanging loop, fox, panda, kitty & duckling peeking from a pouch, assorted | MOQ: 25 pcs"
 }
 ]
 }
