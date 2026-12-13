@@ -274,7 +274,7 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-s
 </div>
 <div class="toast" id="toast"></div>
 
-<script src="data.js?v=20261214k"></script>
+<script src="data.js?v=20261214m"></script>
 <script>
 
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -299,7 +299,7 @@ const ICON={
 "bags":'<path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'};
 const ico=(s,cls="i")=>`<svg class="${cls}" viewBox="0 0 24 24">${ICON[s]||ICON.bags}</svg>`;
 const pad=n=>String(n).padStart(2,"0");
-const img=(s,i)=>`img/${s.slug}/${pad(i+1)}.jpg`;
+const IV=((document.querySelector('script[src^="data.js"]')||{}).src||"").split("v=")[1]||"1";const img=(s,i)=>`img/${s.slug}/${pad(i+1)}.jpg?v=${IV}`;
 function parse(it){
   const m=it.p.match(/Rs\.?\s*([\d,]+)\/-\s*(.*)/i)||[];const val=parseInt((m[1]||"0").replace(/,/g,""));
   let unit=(m[2]||"").replace(/^each\b/i,"pc").replace(/^per\s+/i,"").trim()||"pc";
