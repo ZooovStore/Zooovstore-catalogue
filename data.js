@@ -55,6 +55,12 @@ const CATEGORIES = [
 "n": "Monster Mini Diary",
 "p": "Rs. 48/- each",
 "d": "Cute monster-shaped spiral mini notepad with glitter details, 4 assorted designs | MOQ: 24 pcs"
+},
+{
+"c": "NA-07",
+"n": "Stitch Mini Diary",
+"p": "Rs. 48/- each",
+"d": "Stitch-shaped spiral mini notepad with glitter details, 4 assorted designs | MOQ: 24 pcs"
 }
 ]
 }
@@ -5871,6 +5877,12 @@ const CATEGORIES = [
 "n": "Monster Mini Diary",
 "p": "Rs. 48/- each",
 "d": "Cute monster-shaped spiral mini notepad with glitter details, 4 assorted designs | MOQ: 24 pcs"
+},
+{
+"c": "ND-04",
+"n": "Stitch Mini Diary",
+"p": "Rs. 48/- each",
+"d": "Stitch-shaped spiral mini notepad with glitter details, 4 assorted designs | MOQ: 24 pcs"
 }
 ]
 }
