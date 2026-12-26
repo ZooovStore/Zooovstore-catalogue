@@ -61,6 +61,13 @@ const CATEGORIES = [
 "n": "Stitch Mini Diary",
 "p": "Rs. 48/- each",
 "d": "Stitch-shaped spiral mini notepad with glitter details, 4 assorted designs | MOQ: 24 pcs"
+},
+{
+"c": "NA-08",
+"n": "Bookmark Character Diary",
+"p": "Rs. 205/- each",
+"d": "Spiral hardcover diary with die-cut window cover & character bookmark tabs, 5 designs: Happy Day, Stitch, Sweet Flowers, Kuromi, Floral Bow | MOQ: 12 pcs",
+"x": 4
 }
 ]
 }
@@ -5883,6 +5890,13 @@ const CATEGORIES = [
 "n": "Stitch Mini Diary",
 "p": "Rs. 48/- each",
 "d": "Stitch-shaped spiral mini notepad with glitter details, 4 assorted designs | MOQ: 24 pcs"
+},
+{
+"c": "ND-05",
+"n": "Bookmark Character Diary",
+"p": "Rs. 205/- each",
+"d": "Spiral hardcover diary with die-cut window cover & character bookmark tabs, 5 designs: Happy Day, Stitch, Sweet Flowers, Kuromi, Floral Bow | MOQ: 12 pcs",
+"x": 4
 }
 ]
 }
