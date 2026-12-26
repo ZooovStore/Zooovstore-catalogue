@@ -94,6 +94,12 @@ const CATEGORIES = [
 "n": "Shinchan Ceramic Mug",
 "p": "Rs. 310/- each",
 "d": "Tulip-shape ceramic mug with bubble handle & matching gift box; Time to Sleep, Spring Time & Summer Fun designs | MOQ: 15 pcs"
+},
+{
+"c": "NA-13",
+"n": "Ice Cream Stick Eraser",
+"p": "Rs. 92/- each",
+"d": "Stackable bead eraser on a stick with cute character topper, pastel colours, individually packed | MOQ: 12 pcs"
 }
 ]
 }
@@ -5937,6 +5943,20 @@ const CATEGORIES = [
 "p": "Rs. 195/- each",
 "d": "Padded 3D pony diary with gingham frill edges & snap-button strap, pink & blue designs | MOQ: 12 pcs",
 "x": 2
+}
+]
+},
+{
+"g": "Stationery",
+"t": "Erasers & Sharpeners",
+"code": "ES",
+"slug": "es",
+"items": [
+{
+"c": "ES-01",
+"n": "Ice Cream Stick Eraser",
+"p": "Rs. 92/- each",
+"d": "Stackable bead eraser on a stick with cute character topper, pastel colours, individually packed | MOQ: 12 pcs"
 }
 ]
 }
