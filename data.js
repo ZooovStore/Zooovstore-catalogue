@@ -197,6 +197,12 @@ const CATEGORIES = [
 "n": "Kitty Toothbrush",
 "p": "Rs. 98/- each",
 "d": "Kids' Kitty character toothbrush in dungarees, figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+},
+{
+"c": "NA-30",
+"n": "Kuromi Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' Kuromi character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
 }
 ]
 }
@@ -6470,6 +6476,12 @@ const CATEGORIES = [
 "n": "Kitty Toothbrush",
 "p": "Rs. 98/- each",
 "d": "Kids' Kitty character toothbrush in dungarees, figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+},
+{
+"c": "TB-08",
+"n": "Kuromi Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' Kuromi character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
 }
 ]
 }
