@@ -179,6 +179,24 @@ const CATEGORIES = [
 "n": "Toy Story Toothbrush",
 "p": "Rs. 98/- each",
 "d": "Kids' space ranger character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+},
+{
+"c": "NA-27",
+"n": "Stitch Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' Stitch character toothbrush with figure handle & cap, gift box | MOQ: 12 pcs"
+},
+{
+"c": "NA-28",
+"n": "Cinnamon Roll Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' Cinnamoroll character toothbrush in striped pyjamas, figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+},
+{
+"c": "NA-29",
+"n": "Kitty Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' Kitty character toothbrush in dungarees, figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
 }
 ]
 }
@@ -6434,6 +6452,24 @@ const CATEGORIES = [
 "n": "Toy Story Toothbrush",
 "p": "Rs. 98/- each",
 "d": "Kids' space ranger character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+},
+{
+"c": "TB-05",
+"n": "Stitch Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' Stitch character toothbrush with figure handle & cap, gift box | MOQ: 12 pcs"
+},
+{
+"c": "TB-06",
+"n": "Cinnamon Roll Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' Cinnamoroll character toothbrush in striped pyjamas, figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+},
+{
+"c": "TB-07",
+"n": "Kitty Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' Kitty character toothbrush in dungarees, figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
 }
 ]
 }
