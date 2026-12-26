@@ -7,6 +7,28 @@ const SETTINGS = {
 /* ============================================================ */
 const CATEGORIES = [
 {
+"name": "New Arrivals",
+"icon": "✨",
+"slug": "new-arrivals",
+"subs": [
+{
+"g": "New Arrivals",
+"t": "New Arrivals",
+"code": "NA",
+"slug": "na",
+"items": [
+{
+"c": "NA-01",
+"n": "Mystic Ceramic Mug",
+"p": "Rs. 149/- each",
+"d": "Frosted tulip-shape mug with bubble handle, 3 colours: blue 'Good Luck', yellow-green 'Sweet Girl', pink 'Happy Time' | MOQ: 12 pcs",
+"x": 3
+}
+]
+}
+]
+},
+{
 "name": "Wedding Return Gifts",
 "icon": "🎁",
 "slug": "wedding-return-gifts",
