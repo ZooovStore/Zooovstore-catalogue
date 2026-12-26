@@ -155,6 +155,12 @@ const CATEGORIES = [
 "n": "Pastel Dripping Design Mug",
 "p": "Rs. 98/- each",
 "d": "Pastel coffee mug with white drip & sprinkles top, 'Colourful Life' print; green, purple, yellow & pink | MOQ: 24 pcs"
+},
+{
+"c": "NA-23",
+"n": "My Melody Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' My Melody character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
 }
 ]
 }
@@ -6371,6 +6377,27 @@ const CATEGORIES = [
 "n": "Silicon Selfie Bag",
 "p": "Rs. 198/- each",
 "d": "Cute girl-face silicon sling bag with zip & adjustable printed strap; purple, yellow, blue & pink | MOQ: 12 pcs"
+}
+]
+}
+]
+},
+{
+"name": "Toothbrushes",
+"icon": "🪥",
+"slug": "toothbrushes",
+"subs": [
+{
+"g": "Toothbrushes",
+"t": "Toothbrushes",
+"code": "TB",
+"slug": "tb",
+"items": [
+{
+"c": "TB-01",
+"n": "My Melody Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' My Melody character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
 }
 ]
 }
