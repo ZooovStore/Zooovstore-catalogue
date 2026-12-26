@@ -210,6 +210,12 @@ const CATEGORIES = [
 "p": "Rs. 625/- each",
 "d": "Hard-shell 3D character kids' lunch bag with handle & adjustable shoulder strap; pink unicorn, pastel kitty & green dino | MOQ: 12 pcs",
 "x": 2
+},
+{
+"c": "NA-32",
+"n": "Shinchan Waterproof Bag",
+"p": "Rs. 248/- each",
+"d": "Waterproof Shinchan print zip bag / backpack, cream base | MOQ: 24 pcs"
 }
 ]
 }
@@ -6433,6 +6439,12 @@ const CATEGORIES = [
 "p": "Rs. 625/- each",
 "d": "Hard-shell 3D character kids' lunch bag with handle & adjustable shoulder strap; pink unicorn, pastel kitty & green dino | MOQ: 12 pcs",
 "x": 2
+},
+{
+"c": "BG-18",
+"n": "Shinchan Waterproof Bag",
+"p": "Rs. 248/- each",
+"d": "Waterproof Shinchan print zip bag / backpack, cream base | MOQ: 24 pcs"
 }
 ]
 }
