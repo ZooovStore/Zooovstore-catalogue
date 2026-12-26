@@ -68,6 +68,13 @@ const CATEGORIES = [
 "p": "Rs. 205/- each",
 "d": "Spiral hardcover diary with die-cut window cover & character bookmark tabs, 5 designs: Happy Day, Stitch, Sweet Flowers, Kuromi, Floral Bow | MOQ: 12 pcs",
 "x": 4
+},
+{
+"c": "NA-09",
+"n": "Pony 3D Diary With Frill Design",
+"p": "Rs. 195/- each",
+"d": "Padded 3D pony diary with gingham frill edges & snap-button strap, pink & blue designs | MOQ: 12 pcs",
+"x": 2
 }
 ]
 }
@@ -5897,6 +5904,13 @@ const CATEGORIES = [
 "p": "Rs. 205/- each",
 "d": "Spiral hardcover diary with die-cut window cover & character bookmark tabs, 5 designs: Happy Day, Stitch, Sweet Flowers, Kuromi, Floral Bow | MOQ: 12 pcs",
 "x": 4
+},
+{
+"c": "ND-06",
+"n": "Pony 3D Diary With Frill Design",
+"p": "Rs. 195/- each",
+"d": "Padded 3D pony diary with gingham frill edges & snap-button strap, pink & blue designs | MOQ: 12 pcs",
+"x": 2
 }
 ]
 }
