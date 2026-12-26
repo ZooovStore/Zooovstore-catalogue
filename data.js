@@ -149,6 +149,12 @@ const CATEGORIES = [
 "n": "Cute Chick Mug",
 "p": "Rs. 98/- each",
 "d": "Hatching-chick design mug with yellow top, eggshell base & little feet | MOQ: 24 pcs"
+},
+{
+"c": "NA-22",
+"n": "Pastel Dripping Design Mug",
+"p": "Rs. 98/- each",
+"d": "Pastel coffee mug with white drip & sprinkles top, 'Colourful Life' print; green, purple, yellow & pink | MOQ: 24 pcs"
 }
 ]
 }
@@ -6230,6 +6236,12 @@ const CATEGORIES = [
 "n": "Cute Chick Mug",
 "p": "Rs. 98/- each",
 "d": "Hatching-chick design mug with yellow top, eggshell base & little feet | MOQ: 24 pcs"
+},
+{
+"c": "CM-10",
+"n": "Pastel Dripping Design Mug",
+"p": "Rs. 98/- each",
+"d": "Pastel coffee mug with white drip & sprinkles top, 'Colourful Life' print; green, purple, yellow & pink | MOQ: 24 pcs"
 }
 ]
 }
