@@ -136,6 +136,19 @@ const CATEGORIES = [
 "n": "Astronaut Character Mug",
 "p": "Rs. 98/- each",
 "d": "Astronaut-design mug (approx. 400 ml) with embossed space print & mirror visor; white & blue | MOQ: 24 pcs"
+},
+{
+"c": "NA-20",
+"n": "Cute Foodie Mug",
+"p": "Rs. 98/- each",
+"d": "Fun food-design mug (approx. 400 ml) — French fries, Happy Burger & Popcorn designs | MOQ: 24 pcs",
+"x": 2
+},
+{
+"c": "NA-21",
+"n": "Cute Chick Mug",
+"p": "Rs. 98/- each",
+"d": "Hatching-chick design mug with yellow top, eggshell base & little feet | MOQ: 24 pcs"
 }
 ]
 }
@@ -6204,6 +6217,19 @@ const CATEGORIES = [
 "n": "Astronaut Character Mug",
 "p": "Rs. 98/- each",
 "d": "Astronaut-design mug (approx. 400 ml) with embossed space print & mirror visor; white & blue | MOQ: 24 pcs"
+},
+{
+"c": "CM-08",
+"n": "Cute Foodie Mug",
+"p": "Rs. 98/- each",
+"d": "Fun food-design mug (approx. 400 ml) — French fries, Happy Burger & Popcorn designs | MOQ: 24 pcs",
+"x": 2
+},
+{
+"c": "CM-09",
+"n": "Cute Chick Mug",
+"p": "Rs. 98/- each",
+"d": "Hatching-chick design mug with yellow top, eggshell base & little feet | MOQ: 24 pcs"
 }
 ]
 }
