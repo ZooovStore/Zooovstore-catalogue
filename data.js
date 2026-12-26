@@ -173,6 +173,12 @@ const CATEGORIES = [
 "n": "Lotso Toothbrush",
 "p": "Rs. 98/- each",
 "d": "Kids' pink bear character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+},
+{
+"c": "NA-26",
+"n": "Toy Story Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' space ranger character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
 }
 ]
 }
@@ -6422,6 +6428,12 @@ const CATEGORIES = [
 "n": "Lotso Toothbrush",
 "p": "Rs. 98/- each",
 "d": "Kids' pink bear character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+},
+{
+"c": "TB-04",
+"n": "Toy Story Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' space ranger character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
 }
 ]
 }
