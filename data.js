@@ -229,6 +229,18 @@ const CATEGORIES = [
 "n": "Huntrix Waterproof Bag",
 "p": "Rs. 248/- each",
 "d": "Waterproof KPop Demon Hunters (Huntrix) print zip backpack, lilac | MOQ: 24 pcs"
+},
+{
+"c": "NA-35",
+"n": "Minecraft Waterproof Bag",
+"p": "Rs. 248/- each",
+"d": "Waterproof Minecraft print zip backpack, green pixel design | MOQ: 24 pcs"
+},
+{
+"c": "NA-36",
+"n": "Mario Chest Bag",
+"p": "Rs. 199/- each",
+"d": "Super Mario print zip chest / sling bag, red | MOQ: 24 pcs"
 }
 ]
 }
@@ -6471,6 +6483,18 @@ const CATEGORIES = [
 "n": "Huntrix Waterproof Bag",
 "p": "Rs. 248/- each",
 "d": "Waterproof KPop Demon Hunters (Huntrix) print zip backpack, lilac | MOQ: 24 pcs"
+},
+{
+"c": "BG-21",
+"n": "Minecraft Waterproof Bag",
+"p": "Rs. 248/- each",
+"d": "Waterproof Minecraft print zip backpack, green pixel design | MOQ: 24 pcs"
+},
+{
+"c": "BG-22",
+"n": "Mario Chest Bag",
+"p": "Rs. 199/- each",
+"d": "Super Mario print zip chest / sling bag, red | MOQ: 24 pcs"
 }
 ]
 }
