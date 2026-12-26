@@ -203,6 +203,13 @@ const CATEGORIES = [
 "n": "Kuromi Toothbrush",
 "p": "Rs. 98/- each",
 "d": "Kids' Kuromi character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+},
+{
+"c": "NA-31",
+"n": "3D Cartoon Character Lunch Bag",
+"p": "Rs. 625/- each",
+"d": "Hard-shell 3D character kids' lunch bag with handle & adjustable shoulder strap; pink unicorn, pastel kitty & green dino | MOQ: 12 pcs",
+"x": 2
 }
 ]
 }
@@ -6419,6 +6426,13 @@ const CATEGORIES = [
 "n": "Silicon Selfie Bag",
 "p": "Rs. 198/- each",
 "d": "Cute girl-face silicon sling bag with zip & adjustable printed strap; purple, yellow, blue & pink | MOQ: 12 pcs"
+},
+{
+"c": "BG-17",
+"n": "3D Cartoon Character Lunch Bag",
+"p": "Rs. 625/- each",
+"d": "Hard-shell 3D character kids' lunch bag with handle & adjustable shoulder strap; pink unicorn, pastel kitty & green dino | MOQ: 12 pcs",
+"x": 2
 }
 ]
 }
