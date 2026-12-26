@@ -23,6 +23,13 @@ const CATEGORIES = [
 "p": "Rs. 149/- each",
 "d": "Frosted tulip-shape mug with bubble handle, 3 colours: blue 'Good Luck', yellow-green 'Sweet Girl', pink 'Happy Time' | MOQ: 12 pcs",
 "x": 2
+},
+{
+"c": "NA-02",
+"n": "Sanrio Silicon Pouch",
+"p": "Rs. 290/- each",
+"d": "Quilted silicon zip pencil pouch with 3D charms, 3 designs: pink My Melody, purple Kuromi, blue Cinnamoroll | MOQ: 12 pcs",
+"x": 2
 }
 ]
 }
