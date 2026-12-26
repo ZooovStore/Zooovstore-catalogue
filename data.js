@@ -112,6 +112,12 @@ const CATEGORIES = [
 "n": "Stitch Stick Eraser",
 "p": "Rs. 92/- each",
 "d": "Stackable bead eraser on a stick with Stitch topper, blue, individually packed | MOQ: 12 pcs"
+},
+{
+"c": "NA-16",
+"n": "Cute Puppy Stick Eraser",
+"p": "Rs. 92/- each",
+"d": "Stackable bead eraser on a stick with hot-dog puppy topper, peach & yellow, individually packed | MOQ: 12 pcs"
 }
 ]
 }
@@ -5981,6 +5987,12 @@ const CATEGORIES = [
 "n": "Stitch Stick Eraser",
 "p": "Rs. 92/- each",
 "d": "Stackable bead eraser on a stick with Stitch topper, blue, individually packed | MOQ: 12 pcs"
+},
+{
+"c": "ES-04",
+"n": "Cute Puppy Stick Eraser",
+"p": "Rs. 92/- each",
+"d": "Stackable bead eraser on a stick with hot-dog puppy topper, peach & yellow, individually packed | MOQ: 12 pcs"
 }
 ]
 }
