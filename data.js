@@ -82,6 +82,12 @@ const CATEGORIES = [
 "p": "Rs. 78/- each",
 "d": "Pen that slides into a 13 cm ruler case, with cute dangling charm; pastel colours, paw & panda designs | MOQ: 25 pcs",
 "x": 3
+},
+{
+"c": "NA-11",
+"n": "Premium Big Size Animal Character Cutlery",
+"p": "Rs. 225/- per set",
+"d": "Big size gold-finish spoon & fork with 3D animal handles (chick, tiger, dino, bunny) in gift box, assorted | MOQ: 16 sets"
 }
 ]
 }
@@ -6094,6 +6100,12 @@ const CATEGORIES = [
 "p": "Rs. 699/- per set",
 "d": "Officially licensed Disney Stitch ceramic bowls, 4 designs in gift box | MOQ: 4 sets",
 "x": 1
+},
+{
+"c": "CM-05",
+"n": "Premium Big Size Animal Character Cutlery",
+"p": "Rs. 225/- per set",
+"d": "Big size gold-finish spoon & fork with 3D animal handles (chick, tiger, dino, bunny) in gift box, assorted | MOQ: 16 sets"
 }
 ]
 }
