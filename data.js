@@ -216,6 +216,19 @@ const CATEGORIES = [
 "n": "Shinchan Waterproof Bag",
 "p": "Rs. 248/- each",
 "d": "Waterproof Shinchan print zip bag / backpack, cream base | MOQ: 24 pcs"
+},
+{
+"c": "NA-33",
+"n": "Harry Potter Waterproof Bag",
+"p": "Rs. 248/- each",
+"d": "Waterproof Harry Potter crest print zip backpack; cream & house-colours designs | MOQ: 24 pcs",
+"x": 1
+},
+{
+"c": "NA-34",
+"n": "Huntrix Waterproof Bag",
+"p": "Rs. 248/- each",
+"d": "Waterproof KPop Demon Hunters (Huntrix) print zip backpack, lilac | MOQ: 24 pcs"
 }
 ]
 }
@@ -6445,6 +6458,19 @@ const CATEGORIES = [
 "n": "Shinchan Waterproof Bag",
 "p": "Rs. 248/- each",
 "d": "Waterproof Shinchan print zip bag / backpack, cream base | MOQ: 24 pcs"
+},
+{
+"c": "BG-19",
+"n": "Harry Potter Waterproof Bag",
+"p": "Rs. 248/- each",
+"d": "Waterproof Harry Potter crest print zip backpack; cream & house-colours designs | MOQ: 24 pcs",
+"x": 1
+},
+{
+"c": "BG-20",
+"n": "Huntrix Waterproof Bag",
+"p": "Rs. 248/- each",
+"d": "Waterproof KPop Demon Hunters (Huntrix) print zip backpack, lilac | MOQ: 24 pcs"
 }
 ]
 }
