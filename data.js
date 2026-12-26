@@ -248,6 +248,12 @@ const CATEGORIES = [
 "p": "Rs. 195/- each",
 "d": "Clear PVC kids' zip backpack with character print; Shinchan, Mario, Stitch, Jungle & Minecraft designs | MOQ: 24 pcs",
 "x": 4
+},
+{
+"c": "NA-38",
+"n": "Zootopia Waterproof Bag",
+"p": "Rs. 249/- each",
+"d": "Waterproof Zootopia print zip backpack; blue, yellow & white designs | MOQ: 24 pcs"
 }
 ]
 }
@@ -6509,6 +6515,12 @@ const CATEGORIES = [
 "p": "Rs. 195/- each",
 "d": "Clear PVC kids' zip backpack with character print; Shinchan, Mario, Stitch, Jungle & Minecraft designs | MOQ: 24 pcs",
 "x": 4
+},
+{
+"c": "BG-24",
+"n": "Zootopia Waterproof Bag",
+"p": "Rs. 249/- each",
+"d": "Waterproof Zootopia print zip backpack; blue, yellow & white designs | MOQ: 24 pcs"
 }
 ]
 }
