@@ -241,6 +241,13 @@ const CATEGORIES = [
 "n": "Mario Chest Bag",
 "p": "Rs. 199/- each",
 "d": "Super Mario print zip chest / sling bag, red | MOQ: 24 pcs"
+},
+{
+"c": "NA-37",
+"n": "Kids Transparent Bag",
+"p": "Rs. 195/- each",
+"d": "Clear PVC kids' zip backpack with character print; Shinchan, Mario, Stitch, Jungle & Minecraft designs | MOQ: 24 pcs",
+"x": 4
 }
 ]
 }
@@ -6495,6 +6502,13 @@ const CATEGORIES = [
 "n": "Mario Chest Bag",
 "p": "Rs. 199/- each",
 "d": "Super Mario print zip chest / sling bag, red | MOQ: 24 pcs"
+},
+{
+"c": "BG-23",
+"n": "Kids Transparent Bag",
+"p": "Rs. 195/- each",
+"d": "Clear PVC kids' zip backpack with character print; Shinchan, Mario, Stitch, Jungle & Minecraft designs | MOQ: 24 pcs",
+"x": 4
 }
 ]
 }
