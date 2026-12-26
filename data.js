@@ -167,6 +167,12 @@ const CATEGORIES = [
 "n": "Alien Toothbrush",
 "p": "Rs. 98/- each",
 "d": "Kids' three-eyed alien character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+},
+{
+"c": "NA-25",
+"n": "Lotso Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' pink bear character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
 }
 ]
 }
@@ -6410,6 +6416,12 @@ const CATEGORIES = [
 "n": "Alien Toothbrush",
 "p": "Rs. 98/- each",
 "d": "Kids' three-eyed alien character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+},
+{
+"c": "TB-03",
+"n": "Lotso Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' pink bear character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
 }
 ]
 }
