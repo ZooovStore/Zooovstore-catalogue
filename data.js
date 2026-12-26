@@ -49,6 +49,12 @@ const CATEGORIES = [
 "n": "Foodie Mini Diary",
 "p": "Rs. 48/- each",
 "d": "Food-shaped spiral mini notepad with glitter cover — cupcake, popcorn, fries & burger, assorted | MOQ: 24 pcs"
+},
+{
+"c": "NA-06",
+"n": "Monster Mini Diary",
+"p": "Rs. 48/- each",
+"d": "Cute monster-shaped spiral mini notepad with glitter details, 4 assorted designs | MOQ: 24 pcs"
 }
 ]
 }
@@ -5859,6 +5865,12 @@ const CATEGORIES = [
 "n": "Foodie Mini Diary",
 "p": "Rs. 48/- each",
 "d": "Food-shaped spiral mini notepad with glitter cover — cupcake, popcorn, fries & burger, assorted | MOQ: 24 pcs"
+},
+{
+"c": "ND-03",
+"n": "Monster Mini Diary",
+"p": "Rs. 48/- each",
+"d": "Cute monster-shaped spiral mini notepad with glitter details, 4 assorted designs | MOQ: 24 pcs"
 }
 ]
 }
