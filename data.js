@@ -124,6 +124,12 @@ const CATEGORIES = [
 "n": "Space Stick Eraser",
 "p": "Rs. 92/- each",
 "d": "Stackable bead eraser on a stick with astronaut topper, blue & white, individually packed | MOQ: 12 pcs"
+},
+{
+"c": "NA-18",
+"n": "Silicon Selfie Bag",
+"p": "Rs. 198/- each",
+"d": "Cute girl-face silicon sling bag with zip & adjustable printed strap; purple, yellow, blue & pink | MOQ: 12 pcs"
 }
 ]
 }
@@ -6309,6 +6315,12 @@ const CATEGORIES = [
 "n": "Christmas Duffle Bag",
 "p": "Rs. 150/- each",
 "d": "Round zip duffle bag with shoulder strap, Santa & Merry Christmas prints, assorted designs | MOQ: 30 pcs"
+},
+{
+"c": "BG-16",
+"n": "Silicon Selfie Bag",
+"p": "Rs. 198/- each",
+"d": "Cute girl-face silicon sling bag with zip & adjustable printed strap; purple, yellow, blue & pink | MOQ: 12 pcs"
 }
 ]
 }
