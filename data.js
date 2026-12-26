@@ -130,6 +130,12 @@ const CATEGORIES = [
 "n": "Silicon Selfie Bag",
 "p": "Rs. 198/- each",
 "d": "Cute girl-face silicon sling bag with zip & adjustable printed strap; purple, yellow, blue & pink | MOQ: 12 pcs"
+},
+{
+"c": "NA-19",
+"n": "Astronaut Character Mug",
+"p": "Rs. 98/- each",
+"d": "Astronaut-design mug (approx. 400 ml) with embossed space print & mirror visor; white & blue | MOQ: 24 pcs"
 }
 ]
 }
@@ -6192,6 +6198,12 @@ const CATEGORIES = [
 "n": "Shinchan Ceramic Mug",
 "p": "Rs. 310/- each",
 "d": "Tulip-shape ceramic mug with bubble handle & matching gift box; Time to Sleep, Spring Time & Summer Fun designs | MOQ: 15 pcs"
+},
+{
+"c": "CM-07",
+"n": "Astronaut Character Mug",
+"p": "Rs. 98/- each",
+"d": "Astronaut-design mug (approx. 400 ml) with embossed space print & mirror visor; white & blue | MOQ: 24 pcs"
 }
 ]
 }
