@@ -75,6 +75,13 @@ const CATEGORIES = [
 "p": "Rs. 195/- each",
 "d": "Padded 3D pony diary with gingham frill edges & snap-button strap, pink & blue designs | MOQ: 12 pcs",
 "x": 2
+},
+{
+"c": "NA-10",
+"n": "Ruler Pen Set with Charm",
+"p": "Rs. 78/- each",
+"d": "Pen that slides into a 13 cm ruler case, with cute dangling charm; pastel colours, paw & panda designs | MOQ: 25 pcs",
+"x": 3
 }
 ]
 }
@@ -5813,6 +5820,13 @@ const CATEGORIES = [
 "n": "Christmas LED Pen",
 "p": "Rs. 45/- each",
 "d": "Light-up gel pen with Christmas topper (Santa, tree), red, green & white | MOQ: 48 pcs"
+},
+{
+"c": "PN-11",
+"n": "Ruler Pen Set with Charm",
+"p": "Rs. 78/- each",
+"d": "Pen that slides into a 13 cm ruler case, with cute dangling charm; pastel colours, paw & panda designs | MOQ: 25 pcs",
+"x": 3
 }
 ]
 },
