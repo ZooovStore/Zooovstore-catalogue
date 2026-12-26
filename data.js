@@ -100,6 +100,12 @@ const CATEGORIES = [
 "n": "Ice Cream Stick Eraser",
 "p": "Rs. 92/- each",
 "d": "Stackable bead eraser on a stick with cute character topper, pastel colours, individually packed | MOQ: 12 pcs"
+},
+{
+"c": "NA-14",
+"n": "Kuromi Stick Eraser",
+"p": "Rs. 92/- each",
+"d": "Stackable bead eraser on a stick with Kuromi topper, pink & purple, individually packed | MOQ: 12 pcs"
 }
 ]
 }
@@ -5957,6 +5963,12 @@ const CATEGORIES = [
 "n": "Ice Cream Stick Eraser",
 "p": "Rs. 92/- each",
 "d": "Stackable bead eraser on a stick with cute character topper, pastel colours, individually packed | MOQ: 12 pcs"
+},
+{
+"c": "ES-02",
+"n": "Kuromi Stick Eraser",
+"p": "Rs. 92/- each",
+"d": "Stackable bead eraser on a stick with Kuromi topper, pink & purple, individually packed | MOQ: 12 pcs"
 }
 ]
 }
