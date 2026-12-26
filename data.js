@@ -106,6 +106,12 @@ const CATEGORIES = [
 "n": "Kuromi Stick Eraser",
 "p": "Rs. 92/- each",
 "d": "Stackable bead eraser on a stick with Kuromi topper, pink & purple, individually packed | MOQ: 12 pcs"
+},
+{
+"c": "NA-15",
+"n": "Stitch Stick Eraser",
+"p": "Rs. 92/- each",
+"d": "Stackable bead eraser on a stick with Stitch topper, blue, individually packed | MOQ: 12 pcs"
 }
 ]
 }
@@ -5969,6 +5975,12 @@ const CATEGORIES = [
 "n": "Kuromi Stick Eraser",
 "p": "Rs. 92/- each",
 "d": "Stackable bead eraser on a stick with Kuromi topper, pink & purple, individually packed | MOQ: 12 pcs"
+},
+{
+"c": "ES-03",
+"n": "Stitch Stick Eraser",
+"p": "Rs. 92/- each",
+"d": "Stackable bead eraser on a stick with Stitch topper, blue, individually packed | MOQ: 12 pcs"
 }
 ]
 }
