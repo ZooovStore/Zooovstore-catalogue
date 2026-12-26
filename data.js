@@ -158,9 +158,15 @@ const CATEGORIES = [
 },
 {
 "c": "NA-23",
-"n": "My Melody Toothbrush",
+"n": "Melody Toothbrush",
 "p": "Rs. 98/- each",
-"d": "Kids' My Melody character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+"d": "Kids' Melody character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+},
+{
+"c": "NA-24",
+"n": "Alien Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' three-eyed alien character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
 }
 ]
 }
@@ -6395,9 +6401,15 @@ const CATEGORIES = [
 "items": [
 {
 "c": "TB-01",
-"n": "My Melody Toothbrush",
+"n": "Melody Toothbrush",
 "p": "Rs. 98/- each",
-"d": "Kids' My Melody character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+"d": "Kids' Melody character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
+},
+{
+"c": "TB-02",
+"n": "Alien Toothbrush",
+"p": "Rs. 98/- each",
+"d": "Kids' three-eyed alien character toothbrush with figure handle & cap, gift box, age 3+ | MOQ: 12 pcs"
 }
 ]
 }
