@@ -30,6 +30,13 @@ const CATEGORIES = [
 "p": "Rs. 290/- each",
 "d": "Quilted silicon zip pencil pouch with 3D charms, 3 designs: pink My Melody, purple Kuromi, blue Cinnamoroll | MOQ: 12 pcs",
 "x": 2
+},
+{
+"c": "NA-03",
+"n": "Cute Pastel Beads Hard Shell Pencil Case",
+"p": "Rs. 345/- each",
+"d": "Hard shell zip pencil case with floating pastel beads window, 3D charms & inner pen holder, gift box; pink, purple & blue | MOQ: 12 pcs",
+"x": 3
 }
 ]
 }
