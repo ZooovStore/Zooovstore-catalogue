@@ -22,7 +22,7 @@ const CATEGORIES = [
 "n": "Mystic Ceramic Mug",
 "p": "Rs. 149/- each",
 "d": "Frosted tulip-shape mug with bubble handle, 3 colours: blue 'Good Luck', yellow-green 'Sweet Girl', pink 'Happy Time' | MOQ: 12 pcs",
-"x": 3
+"x": 2
 }
 ]
 }
