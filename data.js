@@ -43,6 +43,12 @@ const CATEGORIES = [
 "n": "Butterfly Mini Diary",
 "p": "Rs. 48/- each",
 "d": "Butterfly-shaped spiral mini notepad with glitter cover, 4 assorted designs | MOQ: 24 pcs"
+},
+{
+"c": "NA-05",
+"n": "Foodie Mini Diary",
+"p": "Rs. 48/- each",
+"d": "Food-shaped spiral mini notepad with glitter cover — cupcake, popcorn, fries & burger, assorted | MOQ: 24 pcs"
 }
 ]
 }
@@ -5847,6 +5853,12 @@ const CATEGORIES = [
 "n": "Butterfly Mini Diary",
 "p": "Rs. 48/- each",
 "d": "Butterfly-shaped spiral mini notepad with glitter cover, 4 assorted designs | MOQ: 24 pcs"
+},
+{
+"c": "ND-02",
+"n": "Foodie Mini Diary",
+"p": "Rs. 48/- each",
+"d": "Food-shaped spiral mini notepad with glitter cover — cupcake, popcorn, fries & burger, assorted | MOQ: 24 pcs"
 }
 ]
 }
