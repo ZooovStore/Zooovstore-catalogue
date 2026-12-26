@@ -37,6 +37,12 @@ const CATEGORIES = [
 "p": "Rs. 345/- each",
 "d": "Hard shell zip pencil case with floating pastel beads window, 3D charms & inner pen holder, gift box; pink, purple & blue | MOQ: 12 pcs",
 "x": 3
+},
+{
+"c": "NA-04",
+"n": "Butterfly Mini Diary",
+"p": "Rs. 48/- each",
+"d": "Butterfly-shaped spiral mini notepad with glitter cover, 4 assorted designs | MOQ: 24 pcs"
 }
 ]
 }
@@ -5827,6 +5833,20 @@ const CATEGORIES = [
 "n": "Christmas Pencil Set 02",
 "p": "Rs. 59/- per set",
 "d": "6 printed pencils with erasers in Christmas gift box, assorted designs | MOQ: 24 sets"
+}
+]
+},
+{
+"g": "Stationery",
+"t": "Notebooks & Diaries",
+"code": "ND",
+"slug": "nd",
+"items": [
+{
+"c": "ND-01",
+"n": "Butterfly Mini Diary",
+"p": "Rs. 48/- each",
+"d": "Butterfly-shaped spiral mini notepad with glitter cover, 4 assorted designs | MOQ: 24 pcs"
 }
 ]
 }
