@@ -88,6 +88,12 @@ const CATEGORIES = [
 "n": "Premium Big Size Animal Character Cutlery",
 "p": "Rs. 225/- per set",
 "d": "Big size gold-finish spoon & fork with 3D animal handles (chick, tiger, dino, bunny) in gift box, assorted | MOQ: 16 sets"
+},
+{
+"c": "NA-12",
+"n": "Shinchan Ceramic Mug",
+"p": "Rs. 310/- each",
+"d": "Tulip-shape ceramic mug with bubble handle & matching gift box; Time to Sleep, Spring Time & Summer Fun designs | MOQ: 15 pcs"
 }
 ]
 }
@@ -6106,6 +6112,12 @@ const CATEGORIES = [
 "n": "Premium Big Size Animal Character Cutlery",
 "p": "Rs. 225/- per set",
 "d": "Big size gold-finish spoon & fork with 3D animal handles (chick, tiger, dino, bunny) in gift box, assorted | MOQ: 16 sets"
+},
+{
+"c": "CM-06",
+"n": "Shinchan Ceramic Mug",
+"p": "Rs. 310/- each",
+"d": "Tulip-shape ceramic mug with bubble handle & matching gift box; Time to Sleep, Spring Time & Summer Fun designs | MOQ: 15 pcs"
 }
 ]
 }
