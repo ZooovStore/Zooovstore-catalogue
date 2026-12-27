@@ -254,6 +254,60 @@ const CATEGORIES = [
 "n": "Zootopia Waterproof Bag",
 "p": "Rs. 249/- each",
 "d": "Waterproof Zootopia print zip backpack; blue, yellow & white designs | MOQ: 24 pcs"
+},
+{
+"c": "NA-39",
+"n": "Minecraft Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, Minecraft print | MOQ: 12 pcs"
+},
+{
+"c": "NA-40",
+"n": "Stitch Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, Stitch print, blue | MOQ: 12 pcs"
+},
+{
+"c": "NA-41",
+"n": "Dinosaur Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, colourful dinosaur print | MOQ: 12 pcs"
+},
+{
+"c": "NA-42",
+"n": "Jungle Adventure Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, Jungle Adventure animal print | MOQ: 12 pcs"
+},
+{
+"c": "NA-43",
+"n": "Candy Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, candy & cupcake print, aqua & pink | MOQ: 12 pcs"
+},
+{
+"c": "NA-44",
+"n": "Kuromi Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, Kuromi rainbow print, lilac | MOQ: 12 pcs"
+},
+{
+"c": "NA-45",
+"n": "Mermaid Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, Mermaid Squad print, sky blue | MOQ: 12 pcs"
+},
+{
+"c": "NA-46",
+"n": "Astronaut Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, bunny astronaut print, white | MOQ: 12 pcs"
+},
+{
+"c": "NA-47",
+"n": "Unicorn Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, unicorn & rainbow print, pink | MOQ: 12 pcs"
 }
 ]
 }
@@ -6521,6 +6575,60 @@ const CATEGORIES = [
 "n": "Zootopia Waterproof Bag",
 "p": "Rs. 249/- each",
 "d": "Waterproof Zootopia print zip backpack; blue, yellow & white designs | MOQ: 24 pcs"
+},
+{
+"c": "BG-25",
+"n": "Minecraft Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, Minecraft print | MOQ: 12 pcs"
+},
+{
+"c": "BG-26",
+"n": "Stitch Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, Stitch print, blue | MOQ: 12 pcs"
+},
+{
+"c": "BG-27",
+"n": "Dinosaur Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, colourful dinosaur print | MOQ: 12 pcs"
+},
+{
+"c": "BG-28",
+"n": "Jungle Adventure Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, Jungle Adventure animal print | MOQ: 12 pcs"
+},
+{
+"c": "BG-29",
+"n": "Candy Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, candy & cupcake print, aqua & pink | MOQ: 12 pcs"
+},
+{
+"c": "BG-30",
+"n": "Kuromi Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, Kuromi rainbow print, lilac | MOQ: 12 pcs"
+},
+{
+"c": "BG-31",
+"n": "Mermaid Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, Mermaid Squad print, sky blue | MOQ: 12 pcs"
+},
+{
+"c": "BG-32",
+"n": "Astronaut Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, bunny astronaut print, white | MOQ: 12 pcs"
+},
+{
+"c": "BG-33",
+"n": "Unicorn Duffle Bag",
+"p": "Rs. 155/- each",
+"d": "Kids' round zip duffle bag with shoulder strap, unicorn & rainbow print, pink | MOQ: 12 pcs"
 }
 ]
 }
