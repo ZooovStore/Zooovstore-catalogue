@@ -274,7 +274,7 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-s
 </div>
 <div class="toast" id="toast"></div>
 
-<script src="data.js?v=20261227zh"></script>
+<script src="data.js?v=20261227zi"></script>
 <script>
 
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -307,29 +307,34 @@ function parse(it){
   const parts=it.d.split("|").map(x=>x.trim()).filter(Boolean);
   let moq=parts.find(x=>/MOQ|Packet\s*=/.test(x))||"";const det=parts.filter(x=>x!==moq).join(" · ");
   moq=moq.replace(/MOQ:\s*/i,"Min. ");
-  return{val,unit,moq,det};
+  const minQ=parseInt((moq.match(/\d+/)||[1])[0])||1;
+  return{val,unit,moq,det,minQ};
 }
 const ALL=[];CATEGORIES.forEach(c=>c.subs.forEach(s=>{s.cat=c;s.items.forEach((it,i)=>{Object.assign(it,parse(it));it.s=s;it.i=i;ALL.push(it)})}));
 const BY={};ALL.forEach(it=>BY[it.c]=it);
+const clampQ=(it,v)=>{v=parseInt(v)||0;return v<it.minQ?it.minQ:v};
 const priceHTML=it=>`₹${it.val.toLocaleString("en-IN")} <small>/ ${esc(it.unit)}</small>`;
 $$("[data-wa]").forEach(a=>a.href=wa("Hi Zooov! I'd like to know more about your products."));
 
 /* ---------- enquiry list ---------- */
-let L=[];try{L=JSON.parse(localStorage.getItem("zooov_enq")||"[]").filter(x=>BY[x.c])}catch(e){}
+let L=[];try{L=JSON.parse(localStorage.getItem("zooov_enq")||"[]").filter(x=>BY[x.c]);L.forEach(x=>{if(x.q!=="")x.q=String(clampQ(BY[x.c],x.q))})}catch(e){}
 const save=()=>{try{localStorage.setItem("zooov_enq",JSON.stringify(L))}catch(e){}badge()};
 const badge=()=>$$(".badge").forEach(b=>{b.textContent=L.length;b.style.display=L.length?"flex":"none"});
 const inL=c=>L.find(x=>x.c===c);
-function addL(c,q){const e=inL(c);if(e){e.q=q||e.q}else L.push({c,q:q||""});save();toast(`${c} added to enquiry list`);refreshBtns()}
+function addL(c,q){q=String(clampQ(BY[c],q));const e=inL(c);if(e){e.q=q||e.q}else L.push({c,q:q||""});save();toast(`${c} added to enquiry list`);refreshBtns()}
 function rmL(c){L=L.filter(x=>x.c!==c);save();refreshBtns()}
 function renderList(){
-  $("#ls").innerHTML=L.length?L.map(x=>{const it=BY[x.c];return `<div class="it"><img src="${img(it.s,it.i)}" alt=""><div class="t"><b>${esc(it.s.t)}</b><span>${esc(it.c)} · ₹${it.val} / ${esc(it.unit)}</span></div><input type="number" min="1" placeholder="Qty" value="${esc(x.q)}" data-q="${x.c}"><button class="rm" data-rm="${x.c}">${'<svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>'}</button></div>`}).join(""):`<div class="empty" style="border:0"><div class="ei">${ico("organizers")}</div><h3>Your list is empty</h3><p>Tap “Add to enquiry” on any design.</p></div>`;
+  $("#ls").innerHTML=L.length?L.map(x=>{const it=BY[x.c];return `<div class="it"><img src="${img(it.s,it.i)}" alt=""><div class="t"><b>${esc(it.s.t)}</b><span>${esc(it.c)} · ₹${it.val} / ${esc(it.unit)}</span></div><input type="number" min="${it.minQ}" placeholder="Min ${it.minQ}" value="${esc(x.q||it.minQ)}" data-q="${x.c}"><button class="rm" data-rm="${x.c}">${'<svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>'}</button></div>`}).join(""):`<div class="empty" style="border:0"><div class="ei">${ico("organizers")}</div><h3>Your list is empty</h3><p>Tap “Add to enquiry” on any design.</p></div>`;
+  sendLink();
+}
+function sendLink(){
   const nm=$("#nm").value.trim();
-  const lines=L.map((x,i)=>{const it=BY[x.c];return `${i+1}. ${it.c} – ${it.s.t} (₹${it.val}/${it.unit})${x.q?` × ${x.q}`:""}`}).join("\n");
+  const lines=L.map((x,i)=>{const it=BY[x.c];return `${i+1}. ${it.c} – ${it.s.t} (₹${it.val}/${it.unit}) × ${clampQ(it,x.q)}`}).join("\n");
   $("#send").href=wa(`Hi Zooov!${nm?` I'm ${nm}.`:""} Please share a quote for:\n\n${lines}\n\nThank you!`);
 }
-$("#ls").addEventListener("input",e=>{const c=e.target.dataset.q;if(c){inL(c).q=e.target.value;save();renderList()}});
+$("#ls").addEventListener("change",e=>{const c=e.target.dataset.q;if(c){const it=BY[c],raw=parseInt(e.target.value)||0,v=clampQ(it,raw);if(raw<it.minQ)toast(`Minimum order for ${c} is ${it.minQ}`);e.target.value=v;inL(c).q=String(v);save();sendLink()}});
 $("#ls").addEventListener("click",e=>{const b=e.target.closest("[data-rm]");if(b){rmL(b.dataset.rm);renderList()}});
-$("#nm").addEventListener("input",renderList);
+$("#nm").addEventListener("input",sendLink);
 $("#clr").onclick=()=>{L=[];save();renderList();refreshBtns()};
 
 /* ---------- modals ---------- */
@@ -341,17 +346,17 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll();if($("#pm
 function gallery(s,it){const a=[img(s,it.i)];for(let k=2;k<=(it.x||0)+1;k++)a.push(img(s,it.i).replace(".jpg","-"+k+".jpg"));return a}
 function showP(c){
   const it=BY[c],s=it.s,n=s.items.length,prev=s.items[(it.i-1+n)%n].c,next=s.items[(it.i+1)%n].c;
-  const q=inL(c)?.q||"";
+  const q=inL(c)?.q||it.minQ;
   const G=gallery(s,it);
   $("#pv").innerHTML=`<div class="gal"><div class="pim"><img id="pmain" src="${G[0]}" alt="${esc(s.t)}"><button class="nav pl" data-p="${prev}"><svg class="i" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><button class="nav pr2" data-p="${next}"><svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div>${G.length>1?`<div class="thumbs">${G.map((u,k)=>`<img src="${u}" data-g="${k}" class="${k?"":"on"}" alt="">`).join("")}</div>`:""}</div>
   <div class="pb"><div class="cd">Design ${esc(it.c)} · ${it.i+1} of ${n}</div><h3>${esc(it.n||s.t)}</h3><div class="pp">${priceHTML(it)}</div>
   ${it.det?`<div class="ds">${esc(it.det)}</div>`:""}${it.moq?`<span class="mq">${esc(it.moq)}</span>`:""}
-  <div class="qty">Quantity <div class="step"><button data-st="-1">−</button><input id="pq" type="number" min="1" value="${esc(q)}" placeholder="Qty"><button data-st="1">+</button></div></div>
+  <div class="qty">Quantity <div class="step"><button data-st="-1">−</button><input id="pq" type="number" min="${it.minQ}" value="${esc(q)}" placeholder="Min ${it.minQ}"><button data-st="1">+</button></div></div>
   <div class="pacts"><button class="btn ln" id="padd">${inL(c)?"Update list":"Add to enquiry"}</button><a class="btn wa" id="pwa" target="_blank" rel="noopener">Order on WhatsApp</a></div></div>`;
-  const upd=()=>{const v=$("#pq").value;$("#pwa").href=wa(`Hi Zooov! I'd like to order design ${it.c} – ${s.t} (₹${it.val}/${it.unit})${v?`, quantity: ${v}`:""}. Please share details.`)};upd();
-  $("#pq").oninput=upd;
-  $$("[data-st]").forEach(b=>b.onclick=()=>{const base=parseInt((it.moq.match(/\d+/)||[1])[0])||1;let v=parseInt($("#pq").value)||0;v=v?Math.max(1,v+(+b.dataset.st)*(base>=10?5:1)):base;$("#pq").value=v;upd()});
-  $("#padd").onclick=()=>{addL(c,$("#pq").value);$("#padd").textContent="Update list"};
+  const upd=()=>{const v=clampQ(it,$("#pq").value);$("#pwa").href=wa(`Hi Zooov! I'd like to order design ${it.c} – ${s.t} (₹${it.val}/${it.unit})${v?`, quantity: ${v}`:""}. Please share details.`)};upd();
+  $("#pq").oninput=upd;$("#pq").onchange=()=>{const raw=parseInt($("#pq").value)||0;if(raw<it.minQ){$("#pq").value=it.minQ;toast(`Minimum order is ${it.minQ}`)}upd()};
+  $$("[data-st]").forEach(b=>b.onclick=()=>{const base=parseInt((it.moq.match(/\d+/)||[1])[0])||1;let v=parseInt($("#pq").value)||0;v=v?Math.max(it.minQ,v+(+b.dataset.st)*(base>=10?5:1)):it.minQ;if(+b.dataset.st<0&&v===it.minQ)toast(`Minimum order is ${it.minQ}`);$("#pq").value=v;upd()});
+  $("#padd").onclick=()=>{$("#pq").value=clampQ(it,$("#pq").value);upd();addL(c,$("#pq").value);$("#padd").textContent="Update list"};
   $$("[data-p]").forEach(b=>b.onclick=()=>showP(b.dataset.p));
   $$("[data-g]").forEach(t=>t.onclick=()=>{$("#pmain").src=t.src;$$("[data-g]").forEach(o=>o.classList.toggle("on",o===t))});
   if($("#pm").style.display!=="flex")open("#pm");
